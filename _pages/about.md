@@ -23,10 +23,6 @@ I hold an MSc degree in Computational Physics from the Niels Bohr Institute, UCP
 
 <div class="timeline" markdown="1">
 
-**2026-11** Giving a talk on **Skyggesider af kunstig intelligens** at the annual meeting for The Association of Development Researchers in Denmark (FAU), <span class="venue">Copenhagen Business School</span>, on 30/11. 
-
-**2026-11** Giving a talk on **Assessing the Sustainability of AI: Current Challenges and Paths Forward** at the 
-AI for Sustainable Energy Planning Workshop, <span class="venue">Aalborg University</span>, on 26/11. 
 
 </div>
 
@@ -34,6 +30,10 @@ AI for Sustainable Energy Planning Workshop, <span class="venue">Aalborg Univers
 ## Recent Activities 
 
 <div class="timeline" markdown="1">
+
+**2026-11** Gave a talk on **Skyggesider af kunstig intelligens** at the annual meeting for The Association of Development Researchers in Denmark (FAU), <span class="venue">Copenhagen Business School</span>. 
+
+**2026-11** Gave a talk on **Assessing the Sustainability of AI: Current Challenges and Paths Forward** at the AI for Sustainable Energy Planning Workshop, <span class="venue">Aalborg University</span>. 
 
 **2026-11** Interview in [INDSIGT podcast](https://open.spotify.com/episode/2Xt5zhaWNVDi5pfW5qofnF?si=b376e987cb144dc0) on hyper-datafication and egocentric data collection out!  
 
