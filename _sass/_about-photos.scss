@@ -51,15 +51,15 @@
   }
 }
 
-/* Row of photos above each section on the talks page, same size as the about page column */
+/* Row of small photos under each section heading on the talks page, max five per row */
 .talk-photos {
   display: grid;
-  grid-template-columns: repeat(auto-fill, 220px);
-  gap: 1.25em;
-  margin-top: 2em;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.9em;
+  margin: 0.5em 0 1.5em;
 
   @include breakpoint(max-width $small) {
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -74,6 +74,7 @@
 
 .talk-photos {
   figure {
+    display: block;
     margin: 0;
   }
 

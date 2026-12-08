@@ -10,6 +10,7 @@ author_profile: true
 {% assign parts = s | split: ":" %}
 {% assign key = parts[0] %}
 {% assign photos = site.data.talks.photos[key] %}
+<h2>{{ parts[1] }}</h2>
 {% if photos %}
 <div class="talk-photos">
   {% for photo in photos %}
@@ -20,7 +21,6 @@ author_profile: true
   {% endfor %}
 </div>
 {% endif %}
-<h2>{{ parts[1] }}</h2>
 <ol class="teach-list">
   {% for item in site.data.talks[key] %}
   <li class="teach-item">
