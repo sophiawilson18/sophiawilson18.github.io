@@ -17,4 +17,6 @@ main:
     children:
       - title: "Hyper-Datafication"
         url: /projects/hyper-datafication/
+      - title: "Resource Profiling Local Agentic AI Systems"
+        url: /projects/resource-profiling-local-agentic-ai/
     

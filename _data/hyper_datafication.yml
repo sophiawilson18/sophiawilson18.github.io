@@ -1,5 +1,5 @@
 # News stories shown on the Hyper-Datafication project page (_projects/hyper-datafication.md).
-# Add new stories at the TOP. Fields:
+# Stories are shown newest first (sorted by date), so the order here does not matter. Fields:
 #   title:      headline shown on the card
 #   source:     name of the outlet
 #   url:        link to the article
@@ -7,6 +7,44 @@
 #   type:       used for the filter buttons, e.g. "Recording everyday work"
 #   region:     used for the filter buttons, e.g. "India"
 #   summary:    your text; Markdown links like [Instawork](https://...) work
+
+
+- title: "Creators sell unpublished footage to AI companies"
+  source: "Bloomberg"
+  url: "https://www.bloomberg.com/news/articles/2025-01-10/youtubers-are-selling-their-unused-video-footage-to-ai-companies"
+  date: "2025-01"
+  type: "Acquiring existing data"
+  region: "Global"
+  summary: >-
+    OpenAI, Google, Moonvalley and other AI companies are paying content creators around USD 1–4 per minute for video that was never published. 
+
+
+- title: "The contract raters behind Google's Gemini"
+  source: "The Guardian"
+  url: "https://www.theguardian.com/technology/2025/sep/11/google-gemini-ai-training-humans"
+  date: "2025-09"
+  type: "Expert data work"
+  region: "United States"
+  summary: >-
+    Thousands of contracters hired to rate and moderate the output of Gemini and AI Overviews under tight deadlines, sometimes on distressing content, for around USD 16–21 an hour. 
+
+- title: "An app that paid users to record their phone calls"
+  source: "TechCrunch"
+  url: "https://techcrunch.com/?p=3049717"
+  date: "2025-09"
+  type: "Crowdsourced data"
+  region: "United States"
+  summary: >-
+    Neon, briefly the No. 2 social app on Apple's US App Store, paid users up to USD 30 a day to record their phone calls and sold the audio to AI companies as training data. It went offline in September 2026 after TechCrunch found a security flaw exposing users' recordings and transcripts.
+
+- title: "Uber drivers paid for data tasks between rides"
+  source: "Bloomberg"
+  url: "https://www.bloomberg.com/news/articles/2025-10-16/uber-giving-some-us-drivers-option-to-earn-money-from-tasks-like-uploading-menus"
+  date: "2025-10"
+  type: "Crowdsourced data"
+  region: "United States"
+  summary: >-
+    Uber added "digital tasks" to its driver app, paying US drivers between rides to record voice clips, take photos and upload documents for Uber AI Solutions, its data-labelling business. 
 
 - title: "Factory workers' footage released as open data"
   source: "Build AI (Hugging Face)"
@@ -107,14 +145,14 @@
   summary: >-
     The American nonprofit media organization, Tech Policy Press, comments on how start-ups, data vendors and gig platforms are racing to collect egocentric and sensor data for training robotic AI systems and argues that these workers need privacy protection at a national level.
 
-- title: "Recordings from Meta's AI smart glasses are ending up in Nairobi, Kenya""
+- title: "Recordings from Meta's AI smart glasses are ending up in Nairobi, Kenya"
   source: "Svenska Dagbladet"
   url: "https://www.svd.se/a/K8nrV4/metas-ai-smart-glasses-and-data-privacy-concerns-workers-say-we-see-everything"
   date: "2026-02"
   type: "Workplace tracking"
   region: "Global"
   summary: >-
-    The Swedish newspaper, Svenska Dagbladet, reveals that private recording from Meta's AI smart glasses are landing on the desks of data annotators in Nairobi, Kenya.
+    The Swedish newspaper, Svenska Dagbladet, reveals that private recordings from Meta's AI smart glasses are landing on the desks of data annotators in Nairobi, Kenya.
 
 - title: "Meet the factory workers training AI to replace themselves"
   source: "Scroll"
@@ -123,7 +161,7 @@
   type: "Recording everyday work"
   region: "India"
   summary: >-
-    The independent Indian digital newsoutlet, Scroll, interviews workers collecting egocentric data and reveals confident documents from data vendors. One worker reports receiving only mango juice for recoding himself do his work.
+    The independent Indian digital news outlet, Scroll, interviews workers collecting egocentric data and reveals confidential documents from data vendors. One worker reports receiving only mango juice for recording himself doing his work.
 
 - title: "The AI factory: the rewiring of India's tech industry"
   source: "Financial Times"
@@ -159,7 +197,7 @@
   type: "Recording everyday work"
   region: "India"
   summary: >-
-    Footage of an Indian barbar recording himself at work.  
+    Footage of an Indian barber recording himself at work.  
 
 - title: "No contracts and a two-thirds pay cut in less than two weeks for Bengaluru market vendors collecting AI training data"
   source: "The News Minute"

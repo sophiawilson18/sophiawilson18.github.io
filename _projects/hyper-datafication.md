@@ -3,9 +3,11 @@ title: "Hyper-Datafication"
 description: "A curated tracker of how AI development is reshaping data production."
 tags: ["FAccT 2026", "Ongoing"]
 order: 1
+image: "/images/illustrations/third_person_factory.svg"
+tracker: hyper_datafication
 ---
 
-Part of my research looks at a trend my co-authors and I call **hyper-datafication** ([Wilson et al., FAccT 2026](https://arxiv.org/abs/2602.00056)). Frontier AI systems were first build on existing data such as web pages, books and code. But increasingly, frontier AI systems are being build on data actively created for this purpose. 
+Part of my research looks at a trend my co-authors and I call **hyper-datafication** ([Wilson et al., FAccT 2026](https://arxiv.org/abs/2602.00056)). Frontier AI systems were first built on existing data such as web pages, books and code. But increasingly, frontier AI systems are being built on data actively created for this purpose. 
 
 > **Hyper-datafication** is the industrialised production and accumulation of data for AI model development across three coupled processes:
 > 1. the large-scale collection and recombination of existing data sources,
@@ -34,7 +36,7 @@ Within hyper-datafication, I am currently most interested in *egocentric data*, 
 
 ## Examples of hyper-datafication
 
-{% assign stories = site.data.hyper_datafication %}
+{% assign stories = site.data.hyper_datafication | sort: "date" | reverse %}
 {% assign types = stories | map: "type" | uniq | sort %}
 {% assign regions = stories | map: "region" | uniq | sort %}
 
@@ -54,7 +56,7 @@ Within hyper-datafication, I am currently most interested in *egocentric data*, 
 
 <div class="hd-grid">
 {% for story in stories %}
-  <article class="hd-card" data-type="{{ story.type | escape }}" data-region="{{ story.region | escape }}">
+  <article class="hd-card hd-card--c{{ forloop.index0 | modulo: 3 }}" data-type="{{ story.type | escape }}" data-region="{{ story.region | escape }}">
     <div class="hd-card__body">
       <div class="hd-card__tags"><span>{{ story.type }}</span><span>{{ story.region }}</span></div>
       <h3 class="hd-card__title">{{ story.title }}</h3>
@@ -72,8 +74,28 @@ Within hyper-datafication, I am currently most interested in *egocentric data*, 
 
 <script>
 (function () {
-  var cards = document.querySelectorAll('.hd-card');
+  var grid = document.querySelector('.hd-grid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.hd-card'));
   var active = { type: '', region: '' };
+  var colCount = 0;
+
+  /* Masonry: put each visible card in the currently shortest column, keeping newest-first order */
+  function layout() {
+    colCount = window.matchMedia('(max-width: 600px)').matches ? 1 : 2;
+    grid.innerHTML = '';
+    var cols = [];
+    for (var i = 0; i < colCount; i++) {
+      var col = document.createElement('div');
+      col.className = 'hd-col';
+      grid.appendChild(col);
+      cols.push(col);
+    }
+    cards.forEach(function (card) {
+      if (card.hidden) { cols[0].appendChild(card); return; }
+      var target = cols.reduce(function (a, b) { return b.offsetHeight < a.offsetHeight ? b : a; });
+      target.appendChild(card);
+    });
+  }
 
   function applyFilters() {
     var shown = 0;
@@ -85,6 +107,7 @@ Within hyper-datafication, I am currently most interested in *egocentric data*, 
     });
     document.getElementById('hd-count').textContent = shown;
     document.querySelector('.hd-empty').hidden = shown > 0;
+    layout();
   }
 
   document.querySelectorAll('.hd-filter-group').forEach(function (group) {
@@ -106,6 +129,12 @@ Within hyper-datafication, I am currently most interested in *egocentric data*, 
       var open = text.classList.toggle('is-open');
       btn.textContent = open ? 'Show less' : 'Read more';
     });
+  });
+
+  layout();
+  window.addEventListener('resize', function () {
+    var wanted = window.matchMedia('(max-width: 600px)').matches ? 1 : 2;
+    if (wanted !== colCount) layout();
   });
 })();
 </script>
