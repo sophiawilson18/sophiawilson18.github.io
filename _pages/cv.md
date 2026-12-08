@@ -7,5 +7,5 @@ redirect_from:
   - /resume
 ---
 
-[Download CV (PDF).](files/CV.pdf) *Last updated: October 2026.*
+[Download my CV](files/CV.pdf). Last updated in October 2026.
 

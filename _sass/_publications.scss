@@ -263,7 +263,11 @@ $pub-small: 0.88em;
     padding: 0.4em 0;
     margin: 0;
 
-    li { padding: 0; }
+    li {
+      display: block;
+      padding: 0;
+      white-space: nowrap;
+    }
 
     a {
       display: block;
@@ -286,9 +290,9 @@ $pub-small: 0.88em;
 }
 
 .masthead__menu-item--active > a {
-  color: $primary-color;
+  color: $masthead-link-color;
   font-weight: 600;
-  box-shadow: inset 0 -2px 0 $primary-color;
+  box-shadow: inset 0 -2px 0 $masthead-link-color;
 }
 
 /* Override the archive layout's blanket link underline */
@@ -300,5 +304,16 @@ $pub-small: 0.88em;
     &:hover {
       text-decoration: underline;
     }
+  }
+}
+
+/* Undo the top-bar link rules inside the Projects dropdown, so all items line up and look the same */
+.greedy-nav .visible-links .has-dropdown .nav-dropdown li {
+  font-weight: normal;
+
+  a {
+    margin: 0;
+
+    &:before { display: none; }
   }
 }
