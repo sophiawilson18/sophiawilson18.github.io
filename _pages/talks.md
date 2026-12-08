@@ -18,6 +18,7 @@ author_profile: true
       <div class="teach-title">{% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</div>
       <div class="teach-meta"><span class="teach-role">{{ item.kind }}</span> · {{ item.event }}</div>
     </div>
+    {% if item.image %}<a class="talk-photo" href="{{ item.image }}" target="_blank" rel="noopener"><img src="{{ item.image }}" alt="Photo from {{ item.event | escape }}" loading="lazy"></a>{% endif %}
   </li>
   {% endfor %}
 </ol>
