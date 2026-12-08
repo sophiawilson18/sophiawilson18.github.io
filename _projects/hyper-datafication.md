@@ -49,7 +49,8 @@ Within hyper-datafication, I am currently most interested in *egocentric data*, 
   <div class="hd-filter-group" data-filter="region">
     <span class="hd-filter-label">Region</span>
     <button type="button" class="hd-chip is-active" data-value="">All</button>
-    {% for r in regions %}<button type="button" class="hd-chip" data-value="{{ r | escape }}">{{ r }}</button>{% endfor %}
+    {% if regions contains "Global" %}<button type="button" class="hd-chip" data-value="Global">Global</button>{% endif %}
+    {% for r in regions %}{% if r != "Global" %}<button type="button" class="hd-chip" data-value="{{ r | escape }}">{{ r }}</button>{% endif %}{% endfor %}
   </div>
   <p class="hd-count"><span id="hd-count">{{ stories.size }}</span> stories</p>
 </div>
