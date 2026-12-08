@@ -233,20 +233,6 @@ $pub-small: 0.88em;
   font-weight: 600;
 }
 
-/* Optional photo thumbnail on the talks page */
-.talk-photo {
-  flex: 0 0 120px;
-  align-self: center;
-
-  img {
-    display: block;
-    width: 120px;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    border-radius: 4px;
-  }
-}
-
 @media (max-width: 600px) {
   .teach-item {
     flex-direction: column;
@@ -255,15 +241,6 @@ $pub-small: 0.88em;
 
   .teach-year {
     flex-basis: auto;
-  }
-
-  .talk-photo {
-    align-self: flex-start;
-    flex-basis: auto;
-
-    img {
-      width: 180px;
-    }
   }
 }
 

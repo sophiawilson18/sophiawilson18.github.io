@@ -5,6 +5,8 @@ permalink: /talks/
 author_profile: true
 ---
 
+<div class="about-layout">
+<div class="about-main">
 {% assign sections = "academia:Academia,industry:Industry & Professional,public:Public & Outreach,media:Media" | split: "," %}
 {% for s in sections %}
 {% assign parts = s | split: ":" %}
@@ -18,8 +20,18 @@ author_profile: true
       <div class="teach-title">{% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</div>
       <div class="teach-meta"><span class="teach-role">{{ item.kind }}</span> · {{ item.event }}</div>
     </div>
-    {% if item.image %}<a class="talk-photo" href="{{ item.image }}" target="_blank" rel="noopener"><img src="{{ item.image }}" alt="Photo from {{ item.event | escape }}" loading="lazy"></a>{% endif %}
   </li>
   {% endfor %}
 </ol>
 {% endfor %}
+</div>
+
+<aside class="about-photos">
+  {% for photo in site.data.talks.photos %}
+  <figure>
+    <img src="{{ photo.image }}" alt="{{ photo.caption | strip_html | escape }}" loading="lazy">
+    <figcaption><span class="photo-date">{{ photo.date }}</span> {{ photo.caption }}</figcaption>
+  </figure>
+  {% endfor %}
+</aside>
+</div>
