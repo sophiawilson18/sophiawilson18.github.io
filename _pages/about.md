@@ -75,31 +75,31 @@ I hold an MSc degree in Computational Physics from the Niels Bohr Institute, UCP
 
 <aside class="about-photos">
   <figure>
-    <img src="/images/about/tv2.jpg" alt="Tv2" loading="lazy">
+    <a href="/images/about/tv2.jpg"><img src="/images/about/tv2.jpg" alt="Tv2" loading="lazy"></a>
     <figcaption><span class="photo-date">2026-10</span> On TV2 Kosmopol commenting on environmental impacts of data centres.</figcaption>
   </figure>
   <figure>
-    <img src="/images/about/aies2026.jpg" alt="Panel AIES 2026" loading="lazy">
+    <a href="/images/about/aies2026.jpg"><img src="/images/about/aies2026.jpg" alt="Panel AIES 2026" loading="lazy"></a>
     <figcaption><span class="photo-date">2026-10</span> Participating in the Responsible AI panel at AIES 2026, Malmö, Sweden.</figcaption>
   </figure>
   <figure>
-    <img src="/images/about/eccv2026.jpg" alt="Presenting my poster at ECCV 2026" loading="lazy">
+    <a href="/images/about/eccv2026.jpg"><img src="/images/about/eccv2026.jpg" alt="Presenting my poster at ECCV 2026" loading="lazy"></a>
     <figcaption><span class="photo-date">2026-09</span> Presenting my poster at ECCV 2026 Limit Workshop, Malmö, Sweden.</figcaption>
   </figure>
   <figure>
-    <img src="/images/about/verden-forsoegt-forklaret.jpg" alt="Recording of the podcast Verden Forsøgt Forklaret" loading="lazy">
+    <a href="/images/about/verden-forsoegt-forklaret.jpg"><img src="/images/about/verden-forsoegt-forklaret.jpg" alt="Recording of the podcast Verden Forsøgt Forklaret" loading="lazy"></a>
     <figcaption><span class="photo-date">2026-09</span> Podcast interview about hyper-datafication on <i>Verden Forsøgt Forklaret</i>.</figcaption>
   </figure>
   <figure>
-    <img src="/images/about/eeml2.jpg" alt="Discussing my poster at EEML 2026" loading="lazy">
+    <a href="/images/about/eeml2.jpg"><img src="/images/about/eeml2.jpg" alt="Discussing my poster at EEML 2026" loading="lazy"></a>
     <figcaption><span class="photo-date">2026-08</span> Discussing our data frugality poster at EEML 2026, Cetinje, Montenegro.</figcaption>
   </figure>
   <figure>
-    <img src="/images/about/faact2-2026.jpg" alt="Presenting on stage at FAccT 2026" loading="lazy">
+    <a href="/images/about/faact2-2026.jpg"><img src="/images/about/faact2-2026.jpg" alt="Presenting on stage at FAccT 2026" loading="lazy"></a>
     <figcaption><span class="photo-date">2026-06</span> Presenting the hyper-datafication paper at FAccT 2026 in Montréal, Canada.</figcaption>
   </figure>
   <figure>
-    <img src="/images/about/folkemoede2026.jpg" alt="Panel debate in the University of Copenhagen tent at Folkemødet 2026" loading="lazy">
+    <a href="/images/about/folkemoede2026.jpg"><img src="/images/about/folkemoede2026.jpg" alt="Panel debate in the University of Copenhagen tent at Folkemødet 2026" loading="lazy"></a>
     <figcaption><span class="photo-date">2026-06</span> Panel debate on love, climate crises, and AI at Folkemødet 2026.</figcaption>
   </figure>
 </aside>

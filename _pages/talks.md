@@ -5,12 +5,21 @@ permalink: /talks/
 author_profile: true
 ---
 
-<div class="about-layout">
-<div class="about-main">
 {% assign sections = "academia:Academia,industry:Industry & Professional,public:Public & Outreach,media:Media" | split: "," %}
 {% for s in sections %}
 {% assign parts = s | split: ":" %}
 {% assign key = parts[0] %}
+{% assign photos = site.data.talks.photos[key] %}
+{% if photos %}
+<div class="talk-photos">
+  {% for photo in photos %}
+  <figure>
+    <a href="{{ photo.image }}" title="{{ photo.caption | strip_html | escape }}"><img src="{{ photo.image }}" alt="{{ photo.caption | strip_html | escape }}" loading="lazy"></a>
+    <figcaption><span class="photo-date">{{ photo.date }}</span> {{ photo.caption }}</figcaption>
+  </figure>
+  {% endfor %}
+</div>
+{% endif %}
 <h2>{{ parts[1] }}</h2>
 <ol class="teach-list">
   {% for item in site.data.talks[key] %}
@@ -24,14 +33,3 @@ author_profile: true
   {% endfor %}
 </ol>
 {% endfor %}
-</div>
-
-<aside class="about-photos">
-  {% for photo in site.data.talks.photos %}
-  <figure>
-    <img src="{{ photo.image }}" alt="{{ photo.caption | strip_html | escape }}" loading="lazy">
-    <figcaption><span class="photo-date">{{ photo.date }}</span> {{ photo.caption }}</figcaption>
-  </figure>
-  {% endfor %}
-</aside>
-</div>
