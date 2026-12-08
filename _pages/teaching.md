@@ -10,15 +10,9 @@ author_profile: true
 {% assign parts = s | split: ":" %}
 {% assign key = parts[0] %}
 <h2>{{ parts[1] }}</h2>
-<ol class="teach-list">
+<div class="timeline timeline--plain">
   {% for item in site.data.teaching[key] %}
-  <li class="teach-item">
-    <span class="teach-year">{{ item.year }}</span>
-    <div class="teach-body">
-      <div class="teach-title">{{ item.title }}</div>
-      <div class="teach-meta"><span class="teach-role">{{ item.role }}</span> · {{ item.details }}</div>
-    </div>
-  </li>
+  <p><strong>{{ item.year }}</strong> {% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}<strong>{{ item.title }}</strong>{% endif %}. {{ item.role }}, {{ item.details }}.</p>
   {% endfor %}
-</ol>
+</div>
 {% endfor %}

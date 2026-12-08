@@ -28,24 +28,34 @@
       box-shadow: 0 0 0 2px #1a9e6b;
     }
 
+    /* Date: text colour and size, bold, followed by a dot (added here, so the entries stay unchanged) */
     strong:first-child {
-      flex-shrink: 0;
-      display: inline-block;
-      background: #eaf7f1;
-      color: #2d6a4f;
-      padding: 0.1em 0.55em;
-      border-radius: 4px;
-      font-family: "Inter", sans-serif;
-      font-size: 0.82em;
-      font-weight: 600;
-      letter-spacing: 0.02em;
+      color: inherit;
+      font-weight: bold;
+
+      &::after { content: "."; }
     }
   }
 }
 
+/* Same entries without the line and dots (Talks and Teaching pages) */
+.timeline.timeline--plain {
+  padding-left: 0;
+  border-left: none;
+
+  p {
+    padding: 0;
+    margin-bottom: 1em;
+
+    &:hover { background: none; }
+    &::before { display: none; }
+  }
+}
+
+/* Venue names are plain text; only titles and links are highlighted */
 .venue {
-  font-weight: 600;
-  color: #2d6a4f;
+  font-weight: inherit;
+  color: inherit;
 }
 
 .keywords strong {

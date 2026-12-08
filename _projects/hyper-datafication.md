@@ -11,7 +11,7 @@ Part of my research looks at a trend my co-authors and I call **hyper-dataficati
 > **Hyper-datafication** is the industrialised production and accumulation of data for AI model development across three coupled processes: (i) the large-scale collection and recombination of existing data sources, (ii) the use of AI systems to generate synthetic data, and (iii) the creation of purpose-built data whose primary function is to serve as training input for AI systems rather than direct human use.
 
 
-## Purpose-built data: the case of egocentric data
+## Egocentric data
 
 Within hyper-datafication, I am currently most interested in *egocentric data*, which is a clear example of purpose-built data (the third process in hyper-datafication). Egocentric data is video recorded from a person's own point of view while they carry out a task. The footage is of no use to the people who record it, but only exists to train robots to do the same work. Many of the stories below are about how this data is produced, and by whom.
 
@@ -30,100 +30,17 @@ Within hyper-datafication, I am currently most interested in *egocentric data*, 
   </figure>
 </div>
 
-## Examples of hyper-datafication
+## Examples of hyper-datafication in the news
 
 {% assign stories = site.data.hyper_datafication | sort: "date" | reverse %}
-{% assign types = stories | map: "type" | uniq | sort %}
-{% assign regions = stories | map: "region" | uniq | sort %}
 
-<div class="hd-filters" aria-label="Filter stories">
-  <div class="hd-filter-group" data-filter="type">
-    <span class="hd-filter-label">Type</span>
-    <div class="hd-chips">
-    <button type="button" class="hd-chip is-active" data-value="">All</button>
-    {% for t in types %}<button type="button" class="hd-chip" data-value="{{ t | escape }}">{{ t }}</button>{% endfor %}
-    </div>
-  </div>
-  <div class="hd-filter-group" data-filter="region">
-    <span class="hd-filter-label">Region</span>
-    <div class="hd-chips">
-    <button type="button" class="hd-chip is-active" data-value="">All</button>
-    {% if regions contains "Global" %}<button type="button" class="hd-chip" data-value="Global">Global</button>{% endif %}
-    {% for r in regions %}{% if r != "Global" %}<button type="button" class="hd-chip" data-value="{{ r | escape }}">{{ r }}</button>{% endif %}{% endfor %}
-    </div>
-  </div>
-</div>
-
-<div class="hd-grid">
+<div class="hd-list">
 {% for story in stories %}
-  <article class="hd-card hd-card--c{{ forloop.index0 | modulo: 3 }}" data-type="{{ story.type | escape }}" data-region="{{ story.region | escape }}">
-    <div class="hd-card__body">
-      <div class="hd-card__tags"><span>{{ story.type }}</span><span>{{ story.region }}</span></div>
-      <h3 class="hd-card__title">{{ story.title }}</h3>
-      <a class="hd-card__source" href="{{ story.url }}">{{ story.source }}{% if story.date and story.date != "" %}, {{ story.date | append: "-01" | date: "%b %Y" }}{% endif %}</a>
-      {% if story.summary and story.summary != "" %}
-      <div class="hd-card__text">{{ story.summary | markdownify }}</div>
-      {% endif %}
-    </div>
+  <article class="hd-item" data-type="{{ story.type | escape }}" data-region="{{ story.region | escape }}">
+    <h3 class="hd-item__title"><a href="{{ story.url }}">{{ story.title }} ({{ story.source }}{% if story.date and story.date != "" %}, {{ story.date | append: "-01" | date: "%B %Y" }}{% endif %})</a></h3>
+    {% if story.summary and story.summary != "" %}
+    <div class="hd-item__text">{{ story.summary | markdownify }}</div>
+    {% endif %}
   </article>
 {% endfor %}
 </div>
-
-<p class="hd-empty" hidden>No stories match these filters.</p>
-
-<script>
-(function () {
-  var grid = document.querySelector('.hd-grid');
-  var cards = Array.prototype.slice.call(grid.querySelectorAll('.hd-card'));
-  var active = { type: '', region: '' };
-  var colCount = 0;
-
-  /* Masonry: put each visible card in the currently shortest column, keeping newest-first order */
-  function layout() {
-    colCount = window.matchMedia('(max-width: 600px)').matches ? 1 : 2;
-    grid.innerHTML = '';
-    var cols = [];
-    for (var i = 0; i < colCount; i++) {
-      var col = document.createElement('div');
-      col.className = 'hd-col';
-      grid.appendChild(col);
-      cols.push(col);
-    }
-    cards.forEach(function (card) {
-      if (card.hidden) { cols[0].appendChild(card); return; }
-      var target = cols.reduce(function (a, b) { return b.offsetHeight < a.offsetHeight ? b : a; });
-      target.appendChild(card);
-    });
-  }
-
-  function applyFilters() {
-    var shown = 0;
-    cards.forEach(function (card) {
-      var ok = (!active.type || card.dataset.type === active.type) &&
-               (!active.region || card.dataset.region === active.region);
-      card.hidden = !ok;
-      if (ok) shown++;
-    });
-    document.querySelector('.hd-empty').hidden = shown > 0;
-    layout();
-  }
-
-  document.querySelectorAll('.hd-filter-group').forEach(function (group) {
-    group.addEventListener('click', function (e) {
-      var chip = e.target.closest('.hd-chip');
-      if (!chip) return;
-      group.querySelectorAll('.hd-chip').forEach(function (c) { c.classList.remove('is-active'); });
-      chip.classList.add('is-active');
-      active[group.dataset.filter] = chip.dataset.value;
-      applyFilters();
-    });
-  });
-
-  layout();
-
-  window.addEventListener('resize', function () {
-    var wanted = window.matchMedia('(max-width: 600px)').matches ? 1 : 2;
-    if (wanted !== colCount) layout();
-  });
-})();
-</script>

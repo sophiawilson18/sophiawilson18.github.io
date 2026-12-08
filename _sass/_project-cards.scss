@@ -1,13 +1,22 @@
+/* The theme puts a shadow around images inside hovered links; turn it off for project thumbnails so their edges don't show */
+.archive a.project-card:hover img,
+.page__content a.project-card:hover img {
+  box-shadow: none;
+}
+
+/* Grid with equal row heights, so every project card is as tall as the tallest one */
 .project-grid {
   margin-top: 0.5em;
+  display: grid;
+  grid-auto-rows: 1fr;
+  gap: 1.4em;
 }
 
 .project-card {
   display: flex;
   align-items: stretch;
-  margin-bottom: 1.4em;
   border-radius: 10px;
-  border: 1px solid #cfe9dc;
+  border: 2px solid #d5d8db;
   background: #fff;
   overflow: hidden;
   text-decoration: none !important;
@@ -17,11 +26,10 @@
   transition: box-shadow 0.2s ease, top 0.2s ease;
 
   &:hover {
-    box-shadow: 0 8px 24px rgba(26, 158, 107, 0.15);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
     top: -3px;
 
     .project-card__title { color: $primary-color; }
-    .project-card__cta { gap: 0.6em; }
   }
 
   @include breakpoint(max-width $small) {
@@ -49,6 +57,7 @@
     padding: 1.5em 1.7em;
     display: flex;
     flex-direction: column;
+    justify-content: center;
   }
 
   &__title {
@@ -64,18 +73,9 @@
     font-size: 0.92em;
     color: $gray;
     line-height: 1.55;
-    margin-bottom: 0.9em;
+    margin-bottom: 0;
   }
 
-  &__cta {
-    margin-top: auto;
-    display: inline-flex;
-    gap: 0.3em;
-    font-size: 0.85em;
-    font-weight: 600;
-    color: #1a9e6b;
-    transition: gap 0.2s ease;
-  }
 }
 
 // Hyper-datafication news tracker
@@ -123,158 +123,52 @@
 }
 
 .page__content blockquote {
-  border-left: 3px solid #9aa0a6;
-  background: #f2f3f4;
+  border-left: 3px solid #1a9e6b;
+  background: #eaf7f1;
   margin: 1.4em 0;
   padding: 0.9em 1.2em;
   border-radius: 0 6px 6px 0;
   font-style: italic;
-  color: #3d4246;
+  color: #2d4a3a;
 
   p { margin: 0; }
 }
 
 /* Hyper-datafication news tracker: filter chips + card grid */
-.hd-filters {
-  margin: 1.8em 0 1.2em;
+/* Story list: plain, one story after another */
+.hd-list {
+  margin-top: 1.2em;
 }
 
-.hd-filter-group {
-  display: flex;
-  align-items: baseline;
-  gap: 0.6em;
-  margin-bottom: 0.5em;
-}
+.hd-item {
+  margin-bottom: 1.6em;
 
-/* Buttons wrap within their own box, so a second line starts under the first button, not under the label */
-.hd-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4em;
-  flex: 1;
-  min-width: 0;
-}
-
-.hd-filter-label {
-  font-size: 0.78em;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: #777;
-  flex: 0 0 5.5em;
-}
-
-.hd-chip {
-  font: inherit;
-  font-size: 0.78em;
-  padding: 0.25em 0.8em;
-  border: 1px solid #cfe9dc;
-  border-radius: 999px;
-  background: #fff;
-  color: #2d6a4f;
-  cursor: pointer;
-  transition: background 0.15s ease, color 0.15s ease;
-
-  &:hover { background: #eaf7f1; }
-
-  &.is-active {
-    background: #1a9e6b;
-    border-color: #1a9e6b;
-    color: #fff;
-  }
-}
-
-.hd-grid {
-  display: flex;
-  align-items: flex-start;
-  gap: 1.4em;
-}
-
-.hd-col {
-  flex: 1 1 0;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 1.8em;
-}
-
-.hd-card {
-  display: flex;
-  flex-direction: column;
-  border: 1px solid #e3efe8;
-  border-radius: 8px;
-  overflow: hidden;
-  background: #f3faf6;
-  transition: box-shadow 0.15s ease;
-
-  &:hover { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07); }
   &[hidden] { display: none; }
-
-  /* Three light background shades, cycling through the stories */
-  /* Each box colour has matching text colours: --hd-dark for tags, --hd-link for links */
-  &--c0 { background: #e6f4ec; border-color: #cde8d8; --hd-dark: #2d6a4f; --hd-link: #1a9e6b; }
-  &--c1 { background: #e5eef8; border-color: #cbdcef; --hd-dark: #2f5f8f; --hd-link: #2f6fb3; }
-  &--c2 { background: #f8eedb; border-color: #ecdbb8; --hd-dark: #7a5210; --hd-link: #a06a12; }
-
-  .hd-card__text a { color: var(--hd-link); }
 }
 
-.hd-card__body {
-  padding: 0.9em 1em 1em;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
+.page__content .hd-item__title {
+  font-size: 1em;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0 0 0.3em;
+  padding: 0;
+  border: 0;
 
-.hd-card__tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35em;
-  margin-bottom: 0.5em;
+  a {
+    text-decoration: none;
 
-  span {
-    font-size: 0.66em;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--hd-dark, #2d6a4f);
-    background: rgba(255, 255, 255, 0.75);
-    padding: 0.15em 0.55em;
-    border-radius: 4px;
+    &:hover { text-decoration: underline; }
   }
 }
 
-.page__content .hd-card__title {
-  font-size: 0.98em;
-  font-weight: 600;
-  line-height: 1.35;
-  margin: 0 0 0.3em;
-}
-
-.hd-card__source {
-  font-size: 0.72em;
-  font-weight: 600;
-  color: var(--hd-link, #1a9e6b);
-  text-decoration: none;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-
-  &:hover { text-decoration: underline; }
-}
-
-.hd-card__text {
-  margin-top: 0.6em;
-  font-size: 0.85em;
+.hd-item__text {
+  font-size: 0.92em;
   line-height: 1.6;
-  color: #444;
+
   p { margin: 0 0 0.5em; }
   p:last-child { margin-bottom: 0; }
 }
 
-.hd-empty {
-  font-size: 0.9em;
-  color: #777;
-}
 
 /* Three-step egocentric data explainer */
 .hd-explainer {

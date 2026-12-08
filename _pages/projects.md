@@ -17,7 +17,6 @@ author_profile: true
   <div class="project-card__body">
     <div class="project-card__title">{{ project.title }}</div>
     <div class="project-card__description">{{ project.description }}</div>
-    <span class="project-card__cta">Explore project &rarr;</span>
   </div>
 </a>
 {% endfor %}

@@ -38,9 +38,10 @@ $pub-small: 0.88em;
   }
 }
 
+/* Venue and award are plain text; only titles and links are highlighted */
 .pub-venue-badge {
-  color: $primary-color;
-  font-weight: 600;
+  color: inherit;
+  font-weight: inherit;
 }
 
 .pub-link {
@@ -57,7 +58,7 @@ $pub-small: 0.88em;
 .pub-card {
   display: flex;
   gap: 1.4em;
-  align-items: flex-start;
+  align-items: center;
   margin-bottom: 1.6em;
   padding-bottom: 1.6em;
   border-bottom: 1px solid $border-color;
@@ -112,8 +113,11 @@ $pub-small: 0.88em;
   min-width: 0;
 }
 
+/* Venue line above the title: same font, size and colour as the author line */
 .pub-card__tags {
   font-size: $pub-small;
+  color: $gray;
+  line-height: 1.6;
   margin-bottom: 0.2em;
 }
 
@@ -138,17 +142,9 @@ $pub-small: 0.88em;
 }
 
 .pub-award-badge {
-  margin-left: 0.4em;
-  color: $primary-color;
-  font-weight: 600;
-}
-
-.pub-card__links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.1em;
-  margin-top: 0.5em;
-  font-size: $pub-small;
+  margin-left: 0;
+  color: inherit;
+  font-weight: inherit;
 }
 
 @media (max-width: 600px) {
@@ -161,10 +157,6 @@ $pub-small: 0.88em;
   }
 }
 
-.pub-section-note {
-  font-size: $pub-small;
-  color: $gray;
-}
 
 /* Teaching page */
 .teach-list {
@@ -174,30 +166,18 @@ $pub-small: 0.88em;
 }
 
 .teach-item {
-  position: relative;
   display: flex;
   gap: 1em;
   align-items: baseline;
-  margin: 0 -0.7em 0.6em;
-  padding: 0.55em 0.7em;
-  border-radius: 6px;
-  transition: background 0.15s ease;
-
-  &:hover {
-    background: #f4fbf8;
-  }
+  margin-bottom: 1.1em;
 }
 
+/* Date: plain bold text in the text colour, like the About page timeline */
 .teach-year {
-  flex: 0 0 5.4em;
+  flex: 0 0 5em;
   white-space: nowrap;
-  text-align: center;
-  background: #eaf7f1;
-  color: $primary-color;
-  padding: 0.1em 0.5em;
-  border-radius: 4px;
-  font-size: 0.82em;
-  font-weight: 600;
+  color: $text-color;
+  font-weight: bold;
 }
 
 .teach-body {
@@ -229,8 +209,8 @@ $pub-small: 0.88em;
 }
 
 .teach-role {
-  color: $text-color;
-  font-weight: 600;
+  color: inherit;
+  font-weight: inherit;
 }
 
 @media (max-width: 600px) {

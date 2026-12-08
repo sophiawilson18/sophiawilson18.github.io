@@ -12,17 +12,11 @@ author_profile: true
 {% assign parts = s | split: ":" %}
 {% assign key = parts[0] %}
 <h2>{{ parts[1] }}</h2>
-<ol class="teach-list">
+<div class="timeline timeline--plain">
   {% for item in site.data.talks[key] %}
-  <li class="teach-item">
-    <span class="teach-year">{{ item.date }}</span>
-    <div class="teach-body">
-      <div class="teach-title">{% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</div>
-      <div class="teach-meta"><span class="teach-role">{{ item.kind }}</span> · {{ item.event }}</div>
-    </div>
-  </li>
+  <p><strong>{{ item.date }}</strong> {% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}<strong>{{ item.title }}</strong>{% endif %}. {{ item.kind }}, {{ item.event }}.</p>
   {% endfor %}
-</ol>
+</div>
 {% endfor %}
 </div>
 

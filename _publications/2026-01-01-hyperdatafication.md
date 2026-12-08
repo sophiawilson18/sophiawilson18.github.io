@@ -9,7 +9,7 @@ venue: 'The 2026 ACM Conference on Fairness, Accountability, and Transparency (F
 venue_short: 'FAccT 2026'
 pubtype: 'ml'
 featured: true
-paperurl: https://arxiv.org/abs/2602.00056
+paperurl: https://dl.acm.org/doi/10.1145/3805689.3812393
 pdf: /publications/files/hyperdatafication.pdf
 poster: /files/posters/hyperdatafication.pdf
 poster_thumb: /images/posters/hyperdatafication.jpg
