@@ -51,51 +51,9 @@
   }
 }
 
-/* Row of small photos under each section heading on the talks page, max five per row */
-.talk-photos {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 0.9em;
-  margin: 0.5em 0 1.5em;
 
-  @include breakpoint(max-width $small) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-/* Shared figure styling for both photo layouts */
-.about-photos,
-.talk-photos {
-  a {
-    display: block;
-    cursor: zoom-in;
-  }
-}
-
-.talk-photos {
-  figure {
-    display: block;
-    margin: 0;
-  }
-
-  img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    border-radius: 4px;
-  }
-
-  figcaption {
-    margin-top: 0.4em;
-    font-family: "Inter", sans-serif;
-    font-size: 0.72em;
-    line-height: 1.35;
-    color: #555;
-  }
-
-  .photo-date {
-    font-weight: 600;
-    color: #2d6a4f;
-  }
+/* Photos are links that open in the theme's lightbox */
+.about-photos a {
+  display: block;
+  cursor: zoom-in;
 }
