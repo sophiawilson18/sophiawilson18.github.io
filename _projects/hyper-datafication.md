@@ -5,15 +5,17 @@ tags: ["FAccT 2026", "Ongoing"]
 order: 1
 ---
 
-In our paper [How Hyper-Datafication Impacts the Sustainability Costs in Frontier AI](https://arxiv.org/abs/2602.00056) (FAccT 2026), we define hyper-datafication as:
+Part of my research looks at a trend my co-authors and I call **hyper-datafication** ([Wilson et al., FAccT 2026](https://arxiv.org/abs/2602.00056)). Frontier AI systems were first build on existing data such as web pages, books and code. But increasingly, frontier AI systems are being build on data actively created for this purpose. 
 
-> **Hyper-datafication** is the industrialised production and accumulation of data for AI model development across three coupled processes: (i) the large-scale collection and recombination of existing data sources, (ii) the use of AI systems to generate synthetic data, and (iii) the creation of purpose-built data whose primary function is to serve as training input for AI systems rather than direct human use.
+> **Hyper-datafication** is the industrialised production and accumulation of data for AI model development across three coupled processes:
+> 1. the large-scale collection and recombination of existing data sources,
+> 2. the use of AI systems to generate synthetic data, and
+> 3. the creation of purpose-built data whose primary function is to serve as training input for AI systems rather than direct human use.
 
-This shift - from building models *from* data to actively *creating* data *for* models - is not an abstract trend. It is happening right now, with real environmental, economic, and social costs that often go unexamined. Occasionally, some of these stories make it into the news. This page is my attempt to keep track of them as they emerge. If you come across stories, feel free to send them my way.
 
 ## Purpose-built data: the case of egocentric data
 
-A clear example of the third process, purpose-built data, is *egocentric data*: video recorded from a person's own point of view while they do a task. The footage has no use for the people recording it; it is produced to train robots to do the same work. Many of the stories below are about how this data is being produced.
+Within hyper-datafication, I am currently most interested in *egocentric data*, which is a clear example of purpose-built data (the third process in hyper-datafication). Egocentric data is video recorded from a person's own point of view while they carry out a task. The footage is of no use to the people who record it, but only exists to train robots to do the same work. Many of the stories below are about how this data is produced, and by whom.
 
 <div class="hd-explainer">
   <figure>
@@ -30,7 +32,7 @@ A clear example of the third process, purpose-built data, is *egocentric data*: 
   </figure>
 </div>
 
-## In the news
+## Examples of hyper-datafication
 
 {% assign stories = site.data.hyper_datafication %}
 {% assign types = stories | map: "type" | uniq | sort %}
@@ -53,9 +55,6 @@ A clear example of the third process, purpose-built data, is *egocentric data*: 
 <div class="hd-grid">
 {% for story in stories %}
   <article class="hd-card" data-type="{{ story.type | escape }}" data-region="{{ story.region | escape }}">
-    {% if story.image %}
-    <a class="hd-card__media" href="{{ story.image }}" title="{{ story.title | escape }}"><img src="{{ story.image }}" alt="" loading="lazy"></a>
-    {% endif %}
     <div class="hd-card__body">
       <div class="hd-card__tags"><span>{{ story.type }}</span><span>{{ story.region }}</span></div>
       <h3 class="hd-card__title">{{ story.title }}</h3>

@@ -6,35 +6,133 @@
 #   date:       YYYY-MM
 #   type:       used for the filter buttons, e.g. "Recording everyday work"
 #   region:     used for the filter buttons, e.g. "India"
-#   image:      optional photo shown at the top of the card, e.g. /images/hyper-datafication/barbers.jpg
 #   summary:    your text; Markdown links like [Instawork](https://...) work
 
-# TODO: no date, text or type/region checked yet (only the title could be read)
-- title: "Meta's AI smart glasses and data privacy: workers say \"we see everything\""
-  source: "Svenska Dagbladet"
-  url: "https://www.svd.se/a/K8nrV4/metas-ai-smart-glasses-and-data-privacy-concerns-workers-say-we-see-everything"
-  date: ""
-  type: "Workplace tracking"
+- title: "Factory workers' footage released as open data"
+  source: "Build AI (Hugging Face)"
+  url: "https://huggingface.co/datasets/builddotai/Egocentric-10K"
+  date: "2025-11"
+  type: "Recording everyday work"
   region: "Global"
-  summary: ""
+  summary: >-
+    The start-up Build AI released 10,000 hours of head-camera footage from 2,153 factory workers as an open dataset, calling it the largest egocentric dataset and the first recorded entirely inside real factories. Larger releases of 100,000 hours (14,228 factory workers) has since followed.
 
-# TODO: no date or text yet (only the video title could be read); check type/region
-- title: "Meet the factory workers training AI to replace themselves"
-  source: "Ground Report"
-  url: "https://www.youtube.com/watch?v=0nS6i5uZJp0"
-  date: ""
+- title: "Tesla's Optimus data collectors"
+  source: "Business Insider"
+  url: "https://www.businessinsider.com/tesla-optimus-humanoid-robot-training-elon-musk-2025-11"
+  date: "2025-11"
+  type: "Recording everyday work"
+  region: "United States"
+  summary: >-
+    Tesla's data collectors repeat everyday motions, such as wiping a table, hundreds of times per shift while wearing a helmet with five cameras and a heavy backpack. In mid-2025 Tesla dropped motion-capture suits and teleoperation for camera-only recording to scale data collection faster.
+
+- title: "Anthropic's Project Panama: buying, scanning and destroying books"
+  source: "The Washington Post"
+  url: "https://www.washingtonpost.com/technology/2026/01/27/anthropic-ai-scan-destroy-books/"
+  date: "2026-01"
+  type: "Acquiring existing data"
+  region: "United States"
+  summary: >-
+    Unsealed court documents show that Anthropic spent tens of millions of dollars buying used books in bulk and cutting off their spines to then scan the pages to produce training data.  
+
+- title: "OpenAI asking contractors to upload work from past jobs"
+  source: "Wired"
+  url: "https://www.wired.com/story/openai-contractor-upload-real-work-documents-ai-agents/"
+  date: "2026-01"
+  type: "Expert data work"
+  region: "United States"
+  summary: >-
+    Documents seen by WIRED show OpenAI and the data company Handshake AI asking contractors to upload real deliverables from their current and former jobs (Word files, spreadsheets, slide decks, code) to build realistic tasks for testing AI agents. Contractors are left to remove confidential and personal information themselves.
+
+- title: "Los Angeles gig workers filming their chores"
+  source: "Los Angeles Times"
+  url: "https://www.aol.com/finance/why-hundreds-people-l-strapping-100000673.html"
+  date: "2026-03"
+  type: "Recording everyday work"
+  region: "United States"
+  summary: >-
+    The staffing app Instawork hands out phone headbands so gig workers can film scripted chores, paying about USD 80 for two hours of video. The start-up Sunain has more than 1,400 contributors in Los Angeles recording unscripted daily life with head and wrist cameras.
+
+- title: "Filming housework for USD 3 an hour"
+  source: "AFP (via Dawn)"
+  url: "https://www.dawn.com/news/2006842"
+  date: "2026-06"
   type: "Recording everyday work"
   region: "India"
-  summary: ""
+  summary: >-
+    A woman in Chennai is paid around 250 rupees (about USD 2.7) an hour by the data company Objectways to film her housework with a phone strapped to her head. Objectways also runs mock apartments in Karur where workers repeat household tasks. 
 
-# TODO: no date or text yet (only the video title could be read); check type/region
+- title: "Indian factory workers told to film themselves for AI"
+  source: "The Guardian"
+  url: "https://www.theguardian.com/global-development/2026/jun/24/indian-factory-workers-told-film-themselves-for-ai-robots"
+  date: "2026-06"
+  type: "Recording everyday work"
+  region: "India"
+  summary: >-
+    Workers in garment and manufacturing factories across several Indian states wear head-mounted cameras throughout their shifts. Factory owners are compensated, while workers received no extra pay.
+
+- title: "Tesla to record assembly workers in Germany"
+  source: "electrive"
+  url: "https://www.electrive.com/2026/07/22/my-colleague-the-robot-optimus-learns-from-tesla-employees-in-grunheide"
+  date: "2026-07"
+  type: "Recording everyday work"
+  region: "Germany"
+  summary: >-
+    According to Handelsblatt, selected workers at Tesla's Gigafactory in Grünheide will wear backpack-mounted cameras during their normal shifts, recording how they grip tools and handle components so that the Optimus humanoid robot can learn the same steps. Tesla already runs this kind of data collection in its US plants.
+
+- title: "Delhi tailors open up the cameras recording them"
+  source: "The India Forum"
+  url: "https://www.theindiaforum.in/economy/ai-needs-human-hands-indian-workers-resist"
+  date: "2026-07"
+  type: "Recording everyday work"
+  region: "India"
+  summary: >-
+    Workers at two garment factories near Delhi were told to wear Egolab head cameras without being told why. Some tailors opened the devices and pulled out the memory cards and found out not only was footage being recorded but also audio. Egolab offered the factories free "AI-powered efficiency reports" in exchange for the footage. Also published by openDemocracy and The Wire.
+
+- title: "Textile workers in Karur not told their footage trains robots"
+  source: "NPR"
+  url: "https://www.npr.org/2026/10/14/g-s1-146907/these-workers-help-train-robots-who-could-one-day-steal-their-jobs"
+  date: "2026-10"
+  type: "Recording everyday work"
+  region: "India"
+  summary: >-
+    At the Texworth textile factory in Karur, Tamil Nadu, India, workers are handed GoPros and smart glasses to record how they fold and pack garments. One worker, who earns USD 90 a month, said nobody had told her that the footage was meant to train robots and she only found out from NPR's reporter.
+
+- title: "A call for national protection of workers' data"
+  source: "Tech Policy Press"
+  url: "https://techpolicy.press/robotics-is-coming-for-workers-data-its-time-for-a-national-response"
+  date: "2026-11"
+  type: "Recording everyday work"
+  region: "United States"
+  summary: >-
+    The American nonprofit media organization, Tech Policy Press, comments on how start-ups, data vendors and gig platforms are racing to collect egocentric and sensor data for training robotic AI systems and argues that these workers need privacy protection at a national level.
+
+- title: "Recordings from Meta's AI smart glasses are ending up in Nairobi, Kenya""
+  source: "Svenska Dagbladet"
+  url: "https://www.svd.se/a/K8nrV4/metas-ai-smart-glasses-and-data-privacy-concerns-workers-say-we-see-everything"
+  date: "2026-02"
+  type: "Workplace tracking"
+  region: "Global"
+  summary: >-
+    The Swedish newspaper, Svenska Dagbladet, reveals that private recording from Meta's AI smart glasses are landing on the desks of data annotators in Nairobi, Kenya.
+
+- title: "Meet the factory workers training AI to replace themselves"
+  source: "Scroll"
+  url: "https://www.youtube.com/watch?v=0nS6i5uZJp0"
+  date: "2026-05"
+  type: "Recording everyday work"
+  region: "India"
+  summary: >-
+    The independent Indian digital newsoutlet, Scroll, interviews workers collecting egocentric data and reveals confident documents from data vendors. One worker reports receiving only mango juice for recoding himself do his work.
+
 - title: "The AI factory: the rewiring of India's tech industry"
   source: "Financial Times"
   url: "https://www.youtube.com/watch?v=UfyxN46tCz8"
-  date: ""
+  date: "2026-06"
   type: "Recording everyday work"
   region: "India"
-  summary: ""
+  summary: >-
+    The Financial Times interviewing multiple stakeholders on how the wave of egocentric data collection is affecting India. 
 
 - title: "Take ten thousand: China's industrial-scale egocentric data collection"
   source: "ChinaTalk"
@@ -43,7 +141,7 @@
   type: "Recording everyday work"
   region: "China"
   summary: >-
-    JD.com is building a data centre in Suqian aiming for more than 5 million hours of first-person footage by 2027 and 10 million by 2028, with over 100,000 residents signed up to film everyday tasks. Recruitment ads offer 100–200 yuan a day for nine-to-six shifts with quotas and no permanent contracts; one worker reported earning 180 yuan (around USD 27) for a day plus overtime after missing the quota. The essay also notes that in India and Southeast Asia, Human Archive pays workers around USD 1 per hour. This is training data production with the familiar features of factory work: quotas, short-term contracts, and low pay.
+    Essay on egocentric data collection in China putting it into a broader context. Examples of goals and investments from Chinese companies.  
 
 - title: "Gig workers record their household chores to teach robots"
   source: "ABC News"
@@ -52,7 +150,7 @@
   type: "Recording everyday work"
   region: "Global"
   summary: >-
-    In Indonesia, 23-year-old Mohamad Dunggio records himself washing dishes, cooking, ironing, and folding clothes with a phone strapped to his head, paid USD 3–10 per hour by companies in Argentina, India, and the US. The Australian company [Appen](https://www.appen.com/) says it can collect around 60,000 hours of such video a month from up to 5,000 contributors worldwide. Workers report late payments, rejected videos, unexplained account cancellations, and fees for withdrawing small earnings, while researchers raise concerns about filming inside private homes and about footage being sold on to third parties.
+    In Indonesia, 23-year-old Mohamad Dunggio records himself washing dishes, cooking, ironing, and folding clothes with a phone strapped to his head, paid USD 3–10 per hour by companies in Argentina, India, and the US. The Australian company Appen says it can collect around 60,000 hours of such video a month from up to 5,000 contributors worldwide. 
 
 - title: "Barbers in India recording their work"
   source: "New Delhi Television"
@@ -60,7 +158,8 @@
   date: "2026-09"
   type: "Recording everyday work"
   region: "India"
-  summary: ""
+  summary: >-
+    Footage of an Indian barbar recording himself at work.  
 
 - title: "No contracts and a two-thirds pay cut in less than two weeks for Bengaluru market vendors collecting AI training data"
   source: "The News Minute"
@@ -69,7 +168,7 @@
   type: "Recording everyday work"
   region: "India"
   summary: >-
-    At the New Thippasandra market in Bengaluru, vendors are hired by companies such as [Instawork](https://www.instawork.com/) to record egocentric video data for AI training. Workers report receiving no written contracts and only a verbal explanation of the arrangement. Within less than two weeks, pay reportedly dropped from 300 rupees (around USD 3) to 100 rupees (around USD 1) per hour without warning or explanation. Vendors are informed that the data may be used to train AI systems capable of performing tasks similar to their own. Yet for many, immediate financial necessity leaves little room to refuse work, even when they believe they may be helping to create systems that could eventually reduce demand for their labour.
+    At the New Thippasandra market in Bengaluru, vendors are hired by companies such as Instawork to record egocentric video data for AI training. Workers report receiving no written contracts and only a verbal explanation of the arrangement. Within less than two weeks, pay reportedly dropped from 300 rupees (around USD 3) to 100 rupees (around USD 1) per hour without warning or explanation. Vendors are informed that the data may be used to train AI systems capable of performing tasks similar to their own. Yet for many, immediate financial necessity leaves little room to refuse work, even when they believe they may be helping to create systems that could eventually reduce demand for their labour.
 
 - title: "\"Free\" housecleaning in exchange for letting cleaners record your home"
   source: "Forbes"
