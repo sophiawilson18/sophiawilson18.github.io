@@ -59,7 +59,7 @@ A clear example of the third process, purpose-built data, is *egocentric data*: 
     <div class="hd-card__body">
       <div class="hd-card__tags"><span>{{ story.type }}</span><span>{{ story.region }}</span></div>
       <h3 class="hd-card__title">{{ story.title }}</h3>
-      <a class="hd-card__source" href="{{ story.url }}">{{ story.source }} · {{ story.date | append: "-01" | date: "%b %Y" }}</a>
+      <a class="hd-card__source" href="{{ story.url }}">{{ story.source }}{% if story.date and story.date != "" %} · {{ story.date | append: "-01" | date: "%b %Y" }}{% endif %}</a>
       {% if story.summary and story.summary != "" %}
       <div class="hd-card__text">{{ story.summary | markdownify }}</div>
       <button type="button" class="hd-card__more" hidden>Read more</button>
@@ -99,7 +99,7 @@ A clear example of the third process, purpose-built data, is *egocentric data*: 
     });
   });
 
-  // Show "Read more" only when the text is actually cut off
+  /* Show "Read more" only when the text is actually cut off */
   document.querySelectorAll('.hd-card__more').forEach(function (btn) {
     var text = btn.previousElementSibling;
     if (text.scrollHeight > text.clientHeight + 2) btn.hidden = false;

@@ -9,6 +9,51 @@
 #   image:      optional photo shown at the top of the card, e.g. /images/hyper-datafication/barbers.jpg
 #   summary:    your text; Markdown links like [Instawork](https://...) work
 
+# TODO: no date, text or type/region checked yet (only the title could be read)
+- title: "Meta's AI smart glasses and data privacy: workers say \"we see everything\""
+  source: "Svenska Dagbladet"
+  url: "https://www.svd.se/a/K8nrV4/metas-ai-smart-glasses-and-data-privacy-concerns-workers-say-we-see-everything"
+  date: ""
+  type: "Workplace tracking"
+  region: "Global"
+  summary: ""
+
+# TODO: no date or text yet (only the video title could be read); check type/region
+- title: "Meet the factory workers training AI to replace themselves"
+  source: "Ground Report"
+  url: "https://www.youtube.com/watch?v=0nS6i5uZJp0"
+  date: ""
+  type: "Recording everyday work"
+  region: "India"
+  summary: ""
+
+# TODO: no date or text yet (only the video title could be read); check type/region
+- title: "The AI factory: the rewiring of India's tech industry"
+  source: "Financial Times"
+  url: "https://www.youtube.com/watch?v=UfyxN46tCz8"
+  date: ""
+  type: "Recording everyday work"
+  region: "India"
+  summary: ""
+
+- title: "Take ten thousand: China's industrial-scale egocentric data collection"
+  source: "ChinaTalk"
+  url: "https://www.chinatalk.media/p/take-ten-thousand-egocentric-data"
+  date: "2026-10"
+  type: "Recording everyday work"
+  region: "China"
+  summary: >-
+    JD.com is building a data centre in Suqian aiming for more than 5 million hours of first-person footage by 2027 and 10 million by 2028, with over 100,000 residents signed up to film everyday tasks. Recruitment ads offer 100–200 yuan a day for nine-to-six shifts with quotas and no permanent contracts; one worker reported earning 180 yuan (around USD 27) for a day plus overtime after missing the quota. The essay also notes that in India and Southeast Asia, Human Archive pays workers around USD 1 per hour. This is training data production with the familiar features of factory work: quotas, short-term contracts, and low pay.
+
+- title: "Gig workers record their household chores to teach robots"
+  source: "ABC News"
+  url: "https://www.abc.net.au/news/2026-09-20/egocentric-training-gig-workers-helping-robots-learn-tasks/107135216"
+  date: "2026-09"
+  type: "Recording everyday work"
+  region: "Global"
+  summary: >-
+    In Indonesia, 23-year-old Mohamad Dunggio records himself washing dishes, cooking, ironing, and folding clothes with a phone strapped to his head, paid USD 3–10 per hour by companies in Argentina, India, and the US. The Australian company [Appen](https://www.appen.com/) says it can collect around 60,000 hours of such video a month from up to 5,000 contributors worldwide. Workers report late payments, rejected videos, unexplained account cancellations, and fees for withdrawing small earnings, while researchers raise concerns about filming inside private homes and about footage being sold on to third parties.
+
 - title: "Barbers in India recording their work"
   source: "New Delhi Television"
   url: "https://www.ndtv.com/offbeat/even-barbers-jobs-may-be-at-risk-harsh-goenka-shares-video-of-ai-learning-to-shave-12048371"
