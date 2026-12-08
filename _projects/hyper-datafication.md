@@ -11,44 +11,102 @@ In our paper [How Hyper-Datafication Impacts the Sustainability Costs in Frontie
 
 This shift - from building models *from* data to actively *creating* data *for* models - is not an abstract trend. It is happening right now, with real environmental, economic, and social costs that often go unexamined. Occasionally, some of these stories make it into the news. This page is my attempt to keep track of them as they emerge. If you come across stories, feel free to send them my way.
 
-<div class="news-tracker">
+## Purpose-built data: the case of egocentric data
 
-<div class="news-item">
-<h3>🤳🇮🇳 Barbers in India recording their work</h3> <a class="news-source" href="https://www.ndtv.com/offbeat/even-barbers-jobs-may-be-at-risk-harsh-goenka-shares-video-of-ai-learning-to-shave-12048371?utm_source=www.ndtv.com&utm_medium=wap-page&utm_campaign=trendingstories">New Delhi Television, September 2026</a>
-<p>
-</p>
+A clear example of the third process, purpose-built data, is *egocentric data*: video recorded from a person's own point of view while they do a task. The footage has no use for the people recording it; it is produced to train robots to do the same work. Many of the stories below are about how this data is being produced.
+
+<div class="hd-explainer">
+  <figure>
+    <img src="/images/illustrations/third_person_factory.svg" alt="A worker doing a task while wearing a head-mounted camera" loading="lazy">
+    <figcaption><span class="hd-step">1</span> A worker wears a head-mounted camera while doing an everyday task.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/illustrations/pov_factory_window.svg" alt="The task seen from the camera's point of view" loading="lazy">
+    <figcaption><span class="hd-step">2</span> The camera records the task from the worker's point of view.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/illustrations/robot_factory.png" alt="A robot doing the same task" loading="lazy">
+    <figcaption><span class="hd-step">3</span> The footage is used to train a robot to do the same job.</figcaption>
+  </figure>
 </div>
 
+## In the news
 
+{% assign stories = site.data.hyper_datafication %}
+{% assign types = stories | map: "type" | uniq | sort %}
+{% assign regions = stories | map: "region" | uniq | sort %}
 
-<div class="news-item">
-<h3>🤳🇮🇳 No contracts and a two-thirds pay cut in less than two weeks for Bengaluru market vendors collecting AI training data</h3> <a class="news-source" href="https://www.youtube.com/watch?v=yT-iu1kovKg">The News Minute, June 2026</a>
-<p>At the New Thippasandra market in Bengaluru, vendors are hired by companies such as <a href="https://www.instawork.com/">Instawork</a> to record egocentric video data for AI training. Workers report receiving no written contracts and only a verbal explanation of the arrangement. Within less than two weeks, pay reportedly dropped from 300 rupees (around USD 3) to 100 rupees (around USD 1) per hour without warning or explanation. Vendors are informed that the data may be used to train AI systems capable of performing tasks similar to their own. Yet for many, immediate financial necessity leaves little room to refuse work, even when they believe they may be helping to create systems that could eventually reduce demand for their labour.</p>
+<div class="hd-filters" aria-label="Filter stories">
+  <div class="hd-filter-group" data-filter="type">
+    <span class="hd-filter-label">Type</span>
+    <button type="button" class="hd-chip is-active" data-value="">All</button>
+    {% for t in types %}<button type="button" class="hd-chip" data-value="{{ t | escape }}">{{ t }}</button>{% endfor %}
+  </div>
+  <div class="hd-filter-group" data-filter="region">
+    <span class="hd-filter-label">Region</span>
+    <button type="button" class="hd-chip is-active" data-value="">All</button>
+    {% for r in regions %}<button type="button" class="hd-chip" data-value="{{ r | escape }}">{{ r }}</button>{% endfor %}
+  </div>
+  <p class="hd-count"><span id="hd-count">{{ stories.size }}</span> stories</p>
 </div>
 
-<div class="news-item">
-<h3>🧹🇺🇸 "Free" housecleaning in exchange for letting cleaners record your home</h3> <a class="news-source" href="https://www.forbes.com/sites/johnkoetsier/2026/05/29/you-can-get-your-home-cleaned-for-free-if-you-let-robots-watch/">Forbes, May 2026</a>
-<p>The German start-up <a href="https://www.shiftapp.nyc/">Shift</a> is offering free housecleaning in New York City in exchange for allowing cleaners to record the session from a first-person perspective, which will then be used to train humanoid robots. A telling sign of just how valuable robot training data has become.</p>
+<div class="hd-grid">
+{% for story in stories %}
+  <article class="hd-card" data-type="{{ story.type | escape }}" data-region="{{ story.region | escape }}">
+    {% if story.image %}
+    <a class="hd-card__media" href="{{ story.image }}" title="{{ story.title | escape }}"><img src="{{ story.image }}" alt="" loading="lazy"></a>
+    {% endif %}
+    <div class="hd-card__body">
+      <div class="hd-card__tags"><span>{{ story.type }}</span><span>{{ story.region }}</span></div>
+      <h3 class="hd-card__title">{{ story.title }}</h3>
+      <a class="hd-card__source" href="{{ story.url }}">{{ story.source }} · {{ story.date | append: "-01" | date: "%b %Y" }}</a>
+      {% if story.summary and story.summary != "" %}
+      <div class="hd-card__text">{{ story.summary | markdownify }}</div>
+      <button type="button" class="hd-card__more" hidden>Read more</button>
+      {% endif %}
+    </div>
+  </article>
+{% endfor %}
 </div>
 
-<div class="news-item">
-<h3>🫆🇺🇸 Meta logs employee keystrokes for AI training</h3> <a class="news-source" href="https://www.reuters.com/sustainability/boards-policy-regulation/meta-start-capturing-employee-mouse-movements-keystrokes-ai-training-data-2026-04-21/">Reuters, April 2026</a>
-<p>Meta is installing tracking software on US employees' computers to capture mouse movements, clicks, keystrokes, and occasional screenshots, feeding the data directly into their AI agent training pipeline. <a href="https://www.bbc.com/news/articles/cvglyklz49jo">A spokesperson from Meta</a> told the BBC that the sole purpose of the data collection is to train agents to perform computer-based tasks. In this way, employees' everyday work has become AI training data.</p>
-</div>
+<p class="hd-empty" hidden>No stories match these filters.</p>
 
-<div class="news-item">
-<h3>🦿🌏 At-home gig recording in more than 50 countries</h3> <a class="news-source" href="https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/">MIT Technology Review, April 2026</a>
-<p>Gig workers in more than 50 countries collect data of everyday tasks. Despite pay being good relative to local standards, questions about privacy arise: how do you keep your private life off camera?</p>
-</div>
+<script>
+(function () {
+  var cards = document.querySelectorAll('.hd-card');
+  var active = { type: '', region: '' };
 
-<div class="news-item">
-<h3>🤖🇨🇳 State-sponsored robot training centres</h3> <a class="news-source" href="https://restofworld.org/2026/china-robots-training-centers-workers/">Rest of World, January 2026</a>
-<p>In China, local governments are building robot training centres and hiring workers to perform mundane tasks to address a shortage of data for humanoid robots. More than 40 state-owned training centres have been announced. This is hyper-datafication operating at state level: purpose-built national infrastructure for training data production.</p>
-</div>
+  function applyFilters() {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var ok = (!active.type || card.dataset.type === active.type) &&
+               (!active.region || card.dataset.region === active.region);
+      card.hidden = !ok;
+      if (ok) shown++;
+    });
+    document.getElementById('hd-count').textContent = shown;
+    document.querySelector('.hd-empty').hidden = shown > 0;
+  }
 
-<div class="news-item">
-<h3>🦾🇮🇳 Hand farms for robot training</h3> <a class="news-source" href="https://quasa.io/media/the-hidden-hand-farms-of-india-fueling-the-ai-robot-revolution-with-human-motion">Quasa, November 2025</a>
-<p>In Bengaluru, workers wearing head-mounted cameras spend hours folding towels, sorting utensils, and stacking boxes, following scripts with strict time limits and earning around USD 230–250 per month. The footage is uploaded to AI labs in the US, where AI models use it to train robots to grasp, fold, and manipulate objects — tasks these robots may eventually perform instead of humans. The workers carrying out these tasks are mostly in the Global South, while the economic and practical benefits of the resulting AI systems predominantly accrue in the Global North. This is a clear example of hyper-datafication, and of how its costs and benefits are distributed unevenly.</p>
-</div>
+  document.querySelectorAll('.hd-filter-group').forEach(function (group) {
+    group.addEventListener('click', function (e) {
+      var chip = e.target.closest('.hd-chip');
+      if (!chip) return;
+      group.querySelectorAll('.hd-chip').forEach(function (c) { c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      active[group.dataset.filter] = chip.dataset.value;
+      applyFilters();
+    });
+  });
 
-</div>
+  // Show "Read more" only when the text is actually cut off
+  document.querySelectorAll('.hd-card__more').forEach(function (btn) {
+    var text = btn.previousElementSibling;
+    if (text.scrollHeight > text.clientHeight + 2) btn.hidden = false;
+    btn.addEventListener('click', function () {
+      var open = text.classList.toggle('is-open');
+      btn.textContent = open ? 'Show less' : 'Read more';
+    });
+  });
+})();
+</script>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="200 110 1200 1100" width="1200" height="1100"><defs></defs>
+  <!-- torso -->
+  <path d="M585 610 C585 545 660 518 720 508 L880 508 C940 518 1015 545 1015 610
+           L1055 1000 L545 1000 Z" fill="#ee6c4d"/>
+  <!-- neck + collar -->
+  <rect x="758" y="425" width="84" height="110" rx="30" fill="#9f6a43"/>
+  <path d="M738 508 C760 560 840 560 862 508 C840 522 760 522 738 508 Z" fill="#9f6a43"/>
+  <path d="M730 506 C754 572 846 572 870 506" fill="none" stroke="#d3573a" stroke-width="14" stroke-linecap="round"/>
+  <!-- ears -->
+  <ellipse cx="692" cy="345" rx="20" ry="32" fill="#9f6a43"/>
+  <ellipse cx="908" cy="345" rx="20" ry="32" fill="#9f6a43"/>
+  <!-- head -->
+  <ellipse cx="800" cy="330" rx="106" ry="128" fill="#bd8558"/>
+  <!-- hair -->
+  <path d="M688 318 C676 190 750 158 800 158 C850 158 924 190 912 318
+           C896 262 850 240 800 240 C750 240 704 262 688 318 Z" fill="#211b18"/>
+  <!-- headband -->
+  <path d="M686 300 C730 322 870 322 914 300 L914 268 C870 290 730 290 686 268 Z"
+        fill="#f5f4f1"/>
+  <path d="M686 300 C730 322 870 322 914 300" fill="none" stroke="#d9d7d1" stroke-width="5"/>
+  <!-- camera on the band -->
+  <rect x="754" y="236" width="92" height="62" rx="14" fill="#2b2f36"/>
+  <circle cx="800" cy="267" r="21" fill="#14171b"/>
+  <circle cx="800" cy="267" r="15" fill="#4a90d9"/>
+  <circle cx="795" cy="262" r="5" fill="#ffffff" opacity=".65"/>
+  <circle cx="831" cy="248" r="5" fill="#e5484d"/>
+  <!-- face (eyes down) -->
+  <path d="M742 350 Q758 362 774 350" fill="none" stroke="#2b1d14" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M826 350 Q842 362 858 350" fill="none" stroke="#2b1d14" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M738 334 Q758 326 776 332" fill="none" stroke="#211b18" stroke-width="7" stroke-linecap="round"/>
+  <path d="M824 332 Q842 326 862 334" fill="none" stroke="#211b18" stroke-width="7" stroke-linecap="round"/>
+  <path d="M794 356 Q784 384 800 388" fill="none" stroke="#9f6a43" stroke-width="6" stroke-linecap="round"/>
+  <path d="M776 420 Q800 432 824 420" fill="none" stroke="#7a4632" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- table, then machine in front of the torso -->
+  <path d="M250 945 L1350 945 L1390 1015 L210 1015 Z" fill="#c9d3dc"/>
+  <path d="M210 1015 L1390 1015 L1390 1050 L210 1050 Z" fill="#a9b6c2"/>
+  <rect x="290" y="1050" width="34" height="150" rx="6" fill="#8896a4"/>
+  <rect x="1276" y="1050" width="34" height="150" rx="6" fill="#8896a4"/>
+  <rect x="1030" y="700" width="86" height="245" rx="22" fill="#7c8da0"/>
+  <rect x="742" y="690" width="374" height="96" rx="34" fill="#8d9db0"/>
+  <rect x="742" y="690" width="374" height="26" rx="13" fill="#a3b2c2"/>
+  <circle cx="1075" cy="738" r="20" fill="#c3ceda"/>
+  <rect x="768" y="770" width="24" height="150" rx="9" fill="#5f7085"/>
+  <rect x="756" y="905" width="140" height="24" rx="8" fill="#a9b7c5"/>
+  <rect x="1030" y="922" width="130" height="24" rx="8" fill="#a9b7c5"/>
+  <line x1="780" y1="915" x2="780" y2="942" stroke="#3b4756" stroke-width="5" stroke-linecap="round"/>
+  <!-- fabric -->
+  <path d="M560 958 L1000 958 L1024 1006 L536 1006 Z" fill="#3d6cb9"/>
+  <path d="M536 1006 L1024 1006 L1024 1016 L536 1016 Z" fill="#325a9c"/>
+  <path d="M600 982 L980 982" stroke="#dfe8f6" stroke-width="4" stroke-dasharray="14 10" stroke-linecap="round"/>
+  <line x1="612" y1="640" x2="575" y2="830" stroke="#d3573a" stroke-width="88" stroke-linecap="round"/>
+  <line x1="575" y1="830" x2="700" y2="944" stroke="#bd8558" stroke-width="64" stroke-linecap="round"/>
+  <line x1="988" y1="640" x2="1025" y2="830" stroke="#d3573a" stroke-width="88" stroke-linecap="round"/>
+  <line x1="1025" y1="830" x2="876" y2="944" stroke="#bd8558" stroke-width="64" stroke-linecap="round"/>
+  <ellipse cx="700" cy="944" rx="44" ry="37.839999999999996" fill="#bd8558"/>
+  <path d="M675.8 930.8 q8.8 22.0 0.88 35.2 M700 926.4 q8.8 22.0 0.88 39.6
+           M724.2 930.8 q8.8 22.0 0.88 35.2" fill="none" stroke="#9f6a43" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="876" cy="944" rx="44" ry="37.839999999999996" fill="#bd8558"/>
+  <path d="M851.8 930.8 q8.8 22.0 0.88 35.2 M876 926.4 q8.8 22.0 0.88 39.6
+           M900.2 930.8 q8.8 22.0 0.88 35.2" fill="none" stroke="#9f6a43" stroke-width="3.5" stroke-linecap="round"/></svg>
