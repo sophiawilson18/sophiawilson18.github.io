@@ -30,7 +30,7 @@ Within hyper-datafication, I am currently most interested in *egocentric data*, 
   </figure>
 </div>
 
-## Examples of hyper-datafication in the news
+## Hyper-datafication in practice
 
 {% assign stories = site.data.hyper_datafication | sort: "date" | reverse %}
 
