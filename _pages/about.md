@@ -76,7 +76,7 @@ I hold an MSc degree in Computational Physics from the Niels Bohr Institute, UCP
 
 <aside class="about-photos">
   <figure>
-    <a href="/images/about/.jpg"><img src="/images/about/dissemination-award-1.jpg" alt="award" loading="lazy"></a>
+    <a href="/images/about/dissemination-award-1.jpg"><img src="/images/about/dissemination-award-1.jpg" alt="Receiving the DIKU Dissemination Award 2026" loading="lazy" style="object-position: center 15%;"></a>
     <figcaption><span class="photo-date">2026-12</span> Won the DIKU Dissemination Award 2026!</figcaption>
   </figure>
   <figure>
