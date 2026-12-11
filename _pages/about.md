@@ -31,6 +31,8 @@ I hold an MSc degree in Computational Physics from the Niels Bohr Institute, UCP
 
 <div class="timeline" markdown="1">
 
+**2026-12** Won the **DISSEMINATIONN AWARD 2026** at the Department of Computer Science, UCPH, as the first PhD student ever! 
+
 **2026-11** Gave a talk on **Skyggesider af kunstig intelligens** at the annual meeting for The Association of Development Researchers in Denmark (FAU), <span class="venue">Copenhagen Business School</span>. 
 
 **2026-11** Gave a talk on **Assessing the Sustainability of AI: Current Challenges and Paths Forward** at the AI for Sustainable Energy Planning Workshop, <span class="venue">Aalborg University</span>. 
@@ -73,6 +75,10 @@ I hold an MSc degree in Computational Physics from the Niels Bohr Institute, UCP
 </div>
 
 <aside class="about-photos">
+  <figure>
+    <a href="/images/about/.jpg"><img src="/images/about/dissemination-award-1.jpg" alt="award" loading="lazy"></a>
+    <figcaption><span class="photo-date">2026-12</span> Won the DIKU Dissemination Award 2026!</figcaption>
+  </figure>
   <figure>
     <a href="/images/about/tv2.jpg"><img src="/images/about/tv2.jpg" alt="Tv2" loading="lazy"></a>
     <figcaption><span class="photo-date">2026-10</span> On TV2 Kosmopol commenting on environmental impacts of data centres.</figcaption>

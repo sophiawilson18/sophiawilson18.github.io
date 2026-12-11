@@ -8,6 +8,16 @@
 #   region:     used for the filter buttons, e.g. "India"
 #   summary:    your text; Markdown links like [Instawork](https://...) work
 
+- title: "Data collection companies are collecting 1000 hours of data per day, while saying the demand is 200-300x higher"
+  source: "The Economic Times"
+  url: "https://economictimes.indiatimes.com/tech/startups/egocentric-data-collection-fuels-ai-robotics-growth-in-india/articleshow/130477296.cms?from=mdr"
+  date: "2026-04"
+  type: "Recording everyday work"
+  region: "India"
+  summary: >-
+    Interviews with Ishank Gputa, co-founder, Humyn AI, and Ravi Shankar, president, Objectways,
+    on the amount of egocentric data being collected. 
+
 
 - title: "Creators sell unpublished footage to AI companies"
   source: "Bloomberg"
