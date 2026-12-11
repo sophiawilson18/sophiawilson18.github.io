@@ -45,7 +45,7 @@ I hold an MSc degree in Computational Physics from the Niels Bohr Institute, UCP
 
 **2026-10** Attended the [AAAI/ACM Conference on AI, Ethics, and Society](https://www.aies-conference.com/2026/) in Malmö, Sweden, sat on the Responsible AI Student Panel, and presented ongoing work on egocentric data collection and annotation. 
 
-**2026-10** Attended [D3A 4.0](https://d3aconference.dk/) in Nyborg, Denmark, and won the Jury's Best Poster Award! Also, co-organised the Deep Dive Workshop on [Resource-Aware & Constrained AI](https://d3aconference.dk/resource-aware-constrained-ai/) at <span class="venue">D3A 2026</span>. 
+**2026-10** Attended [D3A 4.0](https://d3aconference.dk/) in Nyborg, Denmark, and won the **JURY'S BEST POSTER AWARD!** Also, co-organised the Deep Dive Workshop on [Resource-Aware & Constrained AI](https://d3aconference.dk/resource-aware-constrained-ai/) at <span class="venue">D3A 2026</span>. 
 
 **2026-09** Presented a webinar on [Assessing and Mitigating Sustainability Costs of Frontier AI](https://indico.cern.ch/event/1689368/) at the <span class="venue">High Energy Physics Software Foundation Seminars</span>. 
 
@@ -57,7 +57,7 @@ I hold an MSc degree in Computational Physics from the Niels Bohr Institute, UCP
 
 **2026-08** Paper accepted to <span class="venue">ECCV 2026, Limit Workshop</span>! See preprint on arXiv: [Performance-Carbon Trade-Offs across Architectural Biases in Shear Flow Forecasting](https://arxiv.org/abs/2509.24517). 
 
-**2026-08** Attended the [Eastern European Machine Learning Summer School 2026](https://www.eeml.eu/) in Cetinje, Montenegro, and won the Best Poster Award! 
+**2026-08** Attended the [Eastern European Machine Learning Summer School 2026](https://www.eeml.eu/) in Cetinje, Montenegro, and won the **BEST POSTER AWARD**! 
 
 **2026-06** Presented our paper [How Hyper-Datafication Impacts the Sustainability Costs in Frontier AI](https://dl.acm.org/doi/10.1145/3805689.3812393) at <span class="venue">ACM FAccT 2026</span>, Montréal, Canada. 
 
