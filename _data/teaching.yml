@@ -1,5 +1,9 @@
 teaching:
   - year: "2026"
+    title: "”The Sustainability of AI”."
+    role: "Guest lecturer"
+    details: "Diploma Programme, University College Copenhagen"
+  - year: "2026"
     title: "Data Analysis and Machine Learning"
     role: "Lecturer"
     details: "MSc course for high school teachers, Dept. of Computer Science, Aarhus University"
